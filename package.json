@@ -1,0 +1,23 @@
+{
+  "name": "peardashboard",
+  "version": "1.0.0",
+  "main": "dashboard.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dashboard": "node dashboard.js",
+    "start": "node dashboard.js",
+    "build": "node build_indicator.js",
+    "setup": "node build_indicator.js && node run_indicator.mjs"
+  },
+  "keywords": ["pear", "dashboard", "hyperdb", "p2p", "economic", "data", "visualization", "charts", "pear-babies"],
+  "author": "Storyteller",
+  "license": "ISC",
+  "description": "A Pear Babies app for P2P economic data visualization built on HyperDB",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/storytellerjr/PearDashboard.git"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "version": 0,
+  "offset": 0,
+  "schema": [
+    {
+      "name": "members",
+      "namespace": "example",
+      "id": 0,
+      "type": 1,
+      "indexes": [
+        "@example/members-by-name"
+      ],
+      "schema": "@example/members",
+      "derived": false,
+      "key": [
+        "name"
+      ],
+      "trigger": null
+    },
+    {
+      "name": "members-by-name",
+      "namespace": "example",
+      "id": 1,
+      "type": 2,
+      "collection": "@example/members",
+      "unique": true,
+      "deprecated": false,
+      "key": {
+        "type": "string",
+        "map": "mapNameToLowerCase"
+      }
+    },
+    {
+      "name": "indicators",
+      "namespace": "example",
+      "id": 2,
+      "type": 1,
+      "indexes": [],
+      "schema": "@example/indicators",
+      "derived": false,
+      "key": [
+        "indicator_id"
+      ],
+      "trigger": null
+    },
+    {
+      "name": "timeseries",
+      "namespace": "example",
+      "id": 3,
+      "type": 1,
+      "indexes": [],
+      "schema": "@example/timeseries",
+      "derived": false,
+      "key": [
+        "indicator_id",
+        "year"
+      ],
+      "trigger": null
+    }
+  ]
+}

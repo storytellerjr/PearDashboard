@@ -1,0 +1,83 @@
+{
+  "version": 2,
+  "schema": [
+    {
+      "name": "indicators",
+      "namespace": "example",
+      "compact": true,
+      "flagsPosition": -1,
+      "fields": [
+        {
+          "name": "indicator_id",
+          "required": true,
+          "type": "string",
+          "version": 1
+        },
+        {
+          "name": "indicator_name",
+          "required": true,
+          "type": "string",
+          "version": 1
+        },
+        {
+          "name": "indicator_unit_of_measure",
+          "required": true,
+          "type": "string",
+          "version": 1
+        },
+        {
+          "name": "indicator_description",
+          "required": true,
+          "type": "string",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "name": "timeseries",
+      "namespace": "example",
+      "compact": true,
+      "flagsPosition": -1,
+      "fields": [
+        {
+          "name": "indicator_id",
+          "required": true,
+          "type": "string",
+          "version": 1
+        },
+        {
+          "name": "year",
+          "required": true,
+          "type": "uint",
+          "version": 1
+        },
+        {
+          "name": "value",
+          "required": true,
+          "type": "string",
+          "version": 1
+        }
+      ]
+    },
+    {
+      "name": "members",
+      "namespace": "example",
+      "compact": true,
+      "flagsPosition": -1,
+      "fields": [
+        {
+          "name": "name",
+          "required": true,
+          "type": "string",
+          "version": 2
+        },
+        {
+          "name": "age",
+          "required": true,
+          "type": "uint",
+          "version": 2
+        }
+      ]
+    }
+  ]
+}
